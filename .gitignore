@@ -1,4 +1,21 @@
+# Dependencies
 node_modules/
+
+# Environment Varilables
 .env
+.env.*
+
+# Build files
 dist/
 build/
+
+# log
+*.log
+
+# Editor files
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
